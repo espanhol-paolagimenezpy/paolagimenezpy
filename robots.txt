@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://paolagimenezpy.com/sitemap.xml
